@@ -10,8 +10,6 @@ tags:
 
 이름, 국어, 영어, 수학성적을 입려받아 총점과 평균을 구하여 출력
 
-<div style="white-space: pre-wrap; word-break: break-word;">
-
 ```python
 #이름, 국어, 영어, 수학성적을 입려받아 총점과 평균을 구하여 출력
 #입력: 이름(문자열), 국어, 영어, 수학 
@@ -35,7 +33,5 @@ print(student_name, student_total, student_avg)
 
 
 ```
-
-</div>
 
 [Download this file](/assets/files/성적처리1.py)

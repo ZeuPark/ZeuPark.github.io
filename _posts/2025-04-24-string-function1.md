@@ -10,8 +10,6 @@ tags:
 
 문자의 위치값
 
-<div style="white-space: pre-wrap; word-break: break-word;">
-
 ```python
 s = "hobby"
 print(s.count("b")) #b가 몇개 있는가 
@@ -71,7 +69,5 @@ print("123".isdigit())
 s = "hello" #upper 바뀐값을 반환 원래 값은 바뀌지 않는다 
 print(s.upper(),s)
 ```
-
-</div>
 
 [Download this file](/assets/files/문자열함수1.py)

@@ -10,8 +10,6 @@ tags:
 
 복합연산자
 
-<div style="white-space: pre-wrap; word-break: break-word;">
-
 ```python
 """
 컴퓨터는 2진수 처계를 사용한다 
@@ -51,7 +49,5 @@ a *= 1
 a /= 1 
 
 ```
-
-</div>
 
 [Download this file](/assets/files/진법.py)

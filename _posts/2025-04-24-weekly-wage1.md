@@ -10,8 +10,6 @@ tags:
 
 이름, 시간당급여액, 근무시간
 
-<div style="white-space: pre-wrap; word-break: break-word;">
-
 ```python
 #이름, 시간당급여액, 근무시간 
 employee_name = input("name: ")
@@ -27,7 +25,5 @@ print(employee_name + "님의 급여는" + str(pay) + " 입니다") #str을 안�
 
 
 ```
-
-</div>
 
 [Download this file](/assets/files/주급1.py)

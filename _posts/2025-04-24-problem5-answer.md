@@ -10,8 +10,6 @@ tags:
 
 인덱싱이 list 나 string 경우에 각 요소를 숫자를 통해서 접근 가능하다
 
-<div style="white-space: pre-wrap; word-break: break-word;">
-
 ```python
 names =  "홍길동, 임꺽정, 장길산, 최영, 윤관, 강감찬, 서희, 이순신, 남이"
 print(names, type(names))
@@ -67,7 +65,5 @@ nameList[pos] = nameList[pos].replace("장", "김")
 print(nameList)
 
 ```
-
-</div>
 
 [Download this file](/assets/files/문제5 정답.py)
