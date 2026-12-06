@@ -2,10 +2,11 @@
 remote_theme: "mmistakes/minimal-mistakes"
 minimal_mistakes_skin: "default"
 
-title: "Zeu's Notes"
+title: "Zeu Park"
 name: "Zeu Park"
-description: "Exploring energy, data, and everything in between."
-url: "https://zeupark.github.io/"
+description: "Electrical engineering with a focus on power systems and renewable energy integration."
+archive_through: "2025-06-24"
+url: "https://zeupark.github.io"
 baseurl:
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
@@ -97,8 +98,8 @@ analytics:
 # Site Author
 author:
   name             : "Zeu Park"
-  avatar           :  "/assets/images/Ship Circuit AI Generated Logo.png"
-  bio              : "Electrical Engineering student at UNSW, passionate about Power & Energy systems. Exploring the intersection of energy data and Machine Learning."
+  avatar           :
+  bio              : "Electrical engineering with a focus on power systems and renewable energy integration."
   location         : "Sydney, Australia"
   email            :  "parkzeu68@gmail.com"
   links:
