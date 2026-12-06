@@ -2,16 +2,20 @@
 layout: base
 ---
 <section class="intro" aria-labelledby="site-title">
-  <p class="intro-name">{{ site.name | escape }}</p>
-  <h1 id="site-title" class="lede">Renewable Energy Engineering undergraduate at UNSW</h1>
-  <p class="intro-focus">Interested in power systems and grid integration of renewables.</p>
-  <p class="contact-links">
-    <a href="mailto:{{ site.author.email | escape }}">Email</a>
-    {% assign linkedin = site.author.links | where: "label", "LinkedIn" | first %}
-    <a href="{{ linkedin.url | escape }}">LinkedIn</a>
-  </p>
+  <div class="shell intro-inner">
+    <h1 id="site-title">{{ site.name | escape }}</h1>
+    <p class="intro-role">Renewable Energy Engineering undergraduate<span> at UNSW</span></p>
+    <p class="intro-focus">Interested in power systems and renewable energy integration.</p>
+    <div id="contact" class="contact">
+      <a class="contact-email" href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>
+      {% for link in site.author.links %}
+        {% if link.url %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endif %}
+      {% endfor %}
+    </div>
+  </div>
 </section>
 
+<div class="shell home-content">
 {% include post-groups.html %}
 {% assign projects = notes | where_exp: "post", "post.categories contains 'projects'" %}
 {% if projects.size > 0 %}
@@ -28,7 +32,8 @@ layout: base
 </section>
 {% endif %}
 
-<section id="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Contact</h2>
-  <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>
+<section class="archive-summary" aria-labelledby="archive-title">
+  <h2 id="archive-title"><a href="{{ '/posts/' | relative_url }}">Writing archive <span aria-hidden="true">→</span></a></h2>
+  <p>Earlier notes on programming, data, and machine learning.</p>
 </section>
+</div>

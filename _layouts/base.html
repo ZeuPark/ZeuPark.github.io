@@ -26,14 +26,16 @@ layout: null
       </nav>
     </div>
   </header>
-  <main id="main" class="shell">
+  <main id="main" class="{% if page.url == '/' %}home-main{% else %}shell reading-main{% endif %}">
     {{ content }}
   </main>
+  {% unless page.url == '/' %}
   <footer class="site-footer shell">
     <a href="mailto:{{ site.author.email | escape }}">Email</a>
     {% for link in site.author.links %}
       {% if link.url %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endif %}
     {% endfor %}
   </footer>
+  {% endunless %}
 </body>
 </html>

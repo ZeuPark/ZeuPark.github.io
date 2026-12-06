@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --paper: #f8f6f0;
-  --ink: #242a25;
-  --muted: #536158;
-  --accent: #285c4c;
-  --line: #d9dcd2;
-  --surface: #efefea;
+  --paper: #f8f7f2;
+  --ink: #212923;
+  --muted: #4e5c54;
+  --accent: #285747;
+  --line: #d4dbd1;
+  --surface: #edf0e8;
   --serif: Georgia, "Times New Roman", serif;
 }
 
@@ -46,7 +46,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 
-.header-inner, .site-footer, .contact-links, .tag-list {
+.header-inner, .site-footer, .contact, .tag-list {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
@@ -63,43 +63,61 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .header-inner a:hover, .header-inner [aria-current="page"] { text-decoration: underline; }
 .wordmark { color: var(--ink); font-weight: 650; }
 
-main { min-height: 52vh; padding-block: clamp(2.25rem, 7vw, 5rem); }
-h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.16; letter-spacing: -0.035em; }
-h1 { font-size: clamp(2.3rem, 7vw, 4rem); margin: 0 0 0.6em; }
-h2 { font-size: 1.45rem; margin: 0 0 0.7em; }
+.reading-main { min-height: 52vh; padding-block: clamp(2rem, 6vw, 4rem); }
+h1 { font: 400 clamp(2rem, 5.5vw, 3.1rem)/1.12 var(--serif); letter-spacing: -0.035em; margin: 0 0 0.55em; }
+h2 { font-size: 1.25rem; line-height: 1.35; margin: 0 0 0.55em; }
 
-.intro { padding-block: clamp(1rem, 4vw, 3rem); }
-
-.intro-name {
-  margin: 0 0 0.7rem;
-  font-size: 1rem;
-  font-family: inherit;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+.intro {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
 }
 
-.lede {
-  max-width: 22ch;
-  font-family: var(--serif);
-  font-size: clamp(2.1rem, 6.1vw, 4.25rem);
-  line-height: 1.05;
-  letter-spacing: -0.058em;
-  margin: 0 0 0.8rem;
+.intro-inner { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+
+.intro h1 {
+  font-size: clamp(3rem, 8vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  margin-bottom: 0.32em;
 }
 
-.intro-focus { color: var(--muted); margin: 0 0 1.6rem; }
+.intro-role {
+  font-size: clamp(1.08rem, 2.5vw, 1.3rem);
+  font-weight: 620;
+  line-height: 1.4;
+  margin: 0 0 0.45rem;
+}
 
-.contact-links { margin: 0; gap: 0.7rem; }
+.intro-role span { white-space: nowrap; }
+.intro-focus { color: var(--muted); margin: 0 0 1.35rem; }
 
-.contact-links a {
-  border: 1px solid var(--line);
-  border-radius: 0.3rem;
-  padding: 0.4rem 0.85rem;
+.contact {
+  align-items: center;
+  font-size: 0.94rem;
+  scroll-margin-block: 1rem;
+}
+
+.contact a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.contact .contact-email {
+  background: var(--accent);
+  color: var(--paper);
+  border-radius: 0.25rem;
+  padding-inline: 0.8rem;
   text-decoration: none;
+  transition: background-color 150ms ease;
 }
 
-.contact-links a:first-child { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-.contact-links a:hover { text-decoration: underline; }
+.contact .contact-email:hover { background: var(--ink); }
+.contact:target .contact-email { outline: 2px solid var(--accent); outline-offset: 4px; }
+.home-content { padding-block: 1.75rem 3rem; }
+.archive-summary h2 a { color: var(--ink); }
+.archive-summary h2 span { color: var(--accent); margin-inline-start: 0.2em; }
+.archive-summary p { color: var(--muted); margin: 0; }
 
 main section + section {
   border-top: 1px solid var(--line);
@@ -127,12 +145,13 @@ time { font-size: 0.9rem; white-space: nowrap; }
   padding-block: 0.85rem;
 }
 
-.entry-list a { font-weight: 550; }
-.entry-list p { margin: 0.2rem 0 0; }
+.entry-list a { color: var(--ink); font-weight: 600; }
+.entry-list a:hover { color: var(--accent); }
+.entry-list p { margin: 0.25rem 0 0; max-width: 64ch; }
 .tag-list { margin-block: 1.5rem; }
 .tag-list + section { margin-top: 2.5rem; }
 
-.prose { overflow-wrap: anywhere; }
+.prose { max-width: 68ch; line-height: 1.75; overflow-wrap: anywhere; }
 .prose h2, .prose h3 { margin-top: 1.8em; }
 .prose pre { overflow: auto; padding: 1rem; background: var(--surface); }
 .prose code { font-size: 0.92em; }
@@ -143,4 +162,8 @@ time { font-size: 0.9rem; white-space: nowrap; }
 
 @media (max-width: 32rem) {
   .entry-list li { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact .contact-email { transition: none; }
 }
