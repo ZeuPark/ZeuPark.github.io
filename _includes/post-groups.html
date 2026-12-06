@@ -1,0 +1,10 @@
+{%- assign archive = "" | split: "," -%}
+{%- assign notes = "" | split: "," -%}
+{%- for post in site.posts -%}
+  {%- assign post_day = post.date | date: "%Y-%m-%d" -%}
+  {%- if post_day <= site.archive_through -%}
+    {%- assign archive = archive | push: post -%}
+  {%- else -%}
+    {%- assign notes = notes | push: post -%}
+  {%- endif -%}
+{%- endfor -%}

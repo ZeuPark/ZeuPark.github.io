@@ -1,0 +1,12 @@
+{% assign list_limit = include.limit | default: include.entries.size %}
+<ul class="entry-list">
+  {% for entry in include.entries limit:list_limit %}
+    <li>
+      <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: "%d %b %Y" }}</time>
+      <div>
+        <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
+        {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>
