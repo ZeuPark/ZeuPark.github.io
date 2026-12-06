@@ -4,7 +4,7 @@ minimal_mistakes_skin: "default"
 
 title: "Zeu Park"
 name: "Zeu Park"
-description: "Electrical engineering with a focus on power systems and renewable energy integration."
+description: "Renewable Energy Engineering undergraduate at UNSW, interested in power systems and grid integration of renewables."
 archive_through: "2025-06-24"
 url: "https://zeupark.github.io"
 baseurl:
@@ -99,7 +99,7 @@ analytics:
 author:
   name             : "Zeu Park"
   avatar           :
-  bio              : "Electrical engineering with a focus on power systems and renewable energy integration."
+  bio              : "Renewable Energy Engineering undergraduate at UNSW, interested in power systems and grid integration of renewables."
   location         : "Sydney, Australia"
   email            :  "parkzeu68@gmail.com"
   links:
