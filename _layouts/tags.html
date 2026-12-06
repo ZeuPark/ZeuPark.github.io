@@ -14,6 +14,7 @@ layout: base
 {% for tag in tags %}
   <section id="{{ tag[0] | slugify }}">
     <h2>{{ tag[0] | escape }}</h2>
-    {% include post-list.html entries=tag[1] %}
+    {% assign tagged_posts = tag[1] %}
+    {% include post-list.html entries=tagged_posts %}
   </section>
 {% endfor %}
