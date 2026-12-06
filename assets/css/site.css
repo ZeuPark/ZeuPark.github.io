@@ -70,8 +70,8 @@ h2 { font-size: 1.45rem; margin: 0 0 0.7em; }
 
 .intro { padding-block: clamp(1rem, 4vw, 3rem); }
 
-.intro h1 {
-  margin-bottom: 0.7rem;
+.intro-name {
+  margin: 0 0 0.7rem;
   font-size: 1rem;
   font-family: inherit;
   font-weight: 600;
@@ -79,12 +79,15 @@ h2 { font-size: 1.45rem; margin: 0 0 0.7em; }
 }
 
 .lede {
+  max-width: 22ch;
   font-family: var(--serif);
-  font-size: clamp(2.1rem, 6.5vw, 4.65rem);
+  font-size: clamp(2.1rem, 6.1vw, 4.25rem);
   line-height: 1.05;
   letter-spacing: -0.058em;
-  margin: 0 0 1.6rem;
+  margin: 0 0 0.8rem;
 }
+
+.intro-focus { color: var(--muted); margin: 0 0 1.6rem; }
 
 .contact-links { margin: 0; gap: 0.7rem; }
 

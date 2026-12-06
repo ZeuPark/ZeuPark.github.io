@@ -2,8 +2,9 @@
 layout: base
 ---
 <section class="intro" aria-labelledby="site-title">
-  <h1 id="site-title">{{ site.name | escape }}</h1>
-  <p class="lede">Power systems &amp;<br> renewable energy integration.</p>
+  <p class="intro-name">{{ site.name | escape }}</p>
+  <h1 id="site-title" class="lede">Renewable Energy Engineering undergraduate at UNSW</h1>
+  <p class="intro-focus">Interested in power systems and grid integration of renewables.</p>
   <p class="contact-links">
     <a href="mailto:{{ site.author.email | escape }}">Email</a>
     {% assign linkedin = site.author.links | where: "label", "LinkedIn" | first %}
