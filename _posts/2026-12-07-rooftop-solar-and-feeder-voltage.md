@@ -1,6 +1,7 @@
 ---
 title: "Rooftop solar and feeder voltage"
-date: 2026-12-07
+date: "2026-12-07 10:00:00 +1100"
+permalink: /2026/12/07/rooftop-solar-and-feeder-voltage/
 description: "A short test note outlining a simple study of rooftop solar and voltage on a distribution feeder."
 tags:
   - power-systems
